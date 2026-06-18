@@ -134,8 +134,8 @@ export default function HomePage() {
         <div className="font-medium mx-6">
             <header className="py-4">
                 <div className="flex flex-row items-center justify-between">
-                    <p className="text-2xl font-semibold">Housefy</p>
-                    <ul className="flex flex-row items-center gap-5">
+                    <p className="text-xl md:text-2xl font-semibold">Housefy</p>
+                    <ul className="hidden md:flex flex-row items-center gap-5">
                         <li><Link href="#">About</Link></li>
                         <li><Link href="#">Services</Link></li>
                         <li><Link href="#">Contact</Link></li>
@@ -155,24 +155,24 @@ export default function HomePage() {
                     loading="eager"
                 />
 
-                <div className="absolute top-40 left-60 text-white z-30 max-w-xl">
-                    <div className="flex flex-col items-start gap-4">
-                        <h1 className="text-5xl font-bold">Encontre o imóvel perfeito para você</h1>
-                        <p className="text-md font-medium">Somos uma empresa especializada na compra, venda e aluguel de imóveis, dedicada a oferecer as melhores soluções para quem busca realizar o sonho da casa própria.</p>
-                        <div className="flex flex-row items-center gap-2">
+                <div className="absolute inset-0 flex items-center justify-center md:block md:top-40 md:left-60 text-white z-30 max-w-xl px-6 md:px-0">
+                    <div className="flex flex-col items-center md:items-start gap-4 text-center md:text-left">
+                        <h1 className="text-3xl md:text-5xl font-bold">Encontre o imóvel perfeito para você</h1>
+                        <p className="text-sm md:text-md font-medium">Somos uma empresa especializada na compra, venda e aluguel de imóveis, dedicada a oferecer as melhores soluções para quem busca realizar o sonho da casa própria.</p>
+                        <div className="flex flex-col md:flex-row items-center gap-2">
                             <Btn variant="primary" label="Ver Imóveis" />
                             <Btn variant="primary" className="bg-transparent border hover:bg-transparent" label="Alugar Imóveis" />
                         </div>
                     </div>
                 </div>
 
-                <div className="absolute bg-background bottom-0 right-0 w-4xl  z-20 rounded-tl-2xl p-10">
+                <div className="relative md:absolute bg-background md:bottom-0 md:right-0 w-full md:w-auto z-20 rounded-tl-2xl p-6 md:p-10">
                     <div className="flex flex-col gap-4">
-                        <h1 className="text-4xl font-bold">Quem somos?</h1>
-                        <p className="text-md font-normal">Somos uma empresa especializada na compra, venda e aluguel de imóveis, dedicada a oferecer as melhores soluções para quem busca realizar o sonho da casa própria.</p>
+                        <h1 className="text-2xl md:text-4xl font-bold">Quem somos?</h1>
+                        <p className="text-sm md:text-md font-normal">Somos uma empresa especializada na compra, venda e aluguel de imóveis, dedicada a oferecer as melhores soluções para quem busca realizar o sonho da casa própria.</p>
                     </div>
 
-                    <div className="grid grid-cols-4 w-full gap-2 p-4">
+                    <div className="grid grid-cols-2 md:grid-cols-4 w-full gap-2 p-4">
                         {[
                             { number: counter, label: "Imóveis disponíveis" },
                             { number: counter2, label: "Clientes satisfeitos" },
@@ -180,22 +180,22 @@ export default function HomePage() {
                             { number: counter4, label: "Clientes únicos" },
                         ].map((item, index) => (
                             <div key={index}>
-                                <p className="text-5xl text-primary font-bold">{`${item.number}K`}</p>
-                                <p className="text-md">{item.label}</p>
+                                <p className="text-3xl md:text-5xl text-primary font-bold">{`${item.number}K`}</p>
+                                <p className="text-xs md:text-md">{item.label}</p>
                             </div>
                         ))}
                     </div>
                 </div>
             </section>
 
-            <section className="mt-20 mb-20 ">
-                <div className="flex items-start justify-between gap-2 mb-10">
-                    <div className="text-4xl font-bold">
+            <section className="mt-10 md:mt-20 mb-10 md:mb-20">
+                <div className="flex flex-col md:flex-row items-start justify-between gap-4 md:gap-2 mb-6 md:mb-10">
+                    <div className="text-2xl md:text-4xl font-bold">
                         <p className="text-foreground">Descubra o imóvel ideal para você</p>
                         <h2 className="text-primary">Os Melhores imóveis para você</h2>
                     </div>
-                    <div className="max-w-4xl">
-                        <p className="text-md">
+                    <div className="w-full md:max-w-4xl">
+                        <p className="text-sm md:text-md">
                             Somos uma empresa especializada na compra, venda e aluguel de imóveis,
                             dedicada a oferecer as melhores soluções para quem busca realizar o sonho
                             da casa própria. Nossos imóveis são selecionados a dedo para atender as
@@ -205,23 +205,23 @@ export default function HomePage() {
                     </div>
                 </div>
 
-                <div className="grid grid-cols-2 gap-2 h-[615px]">
-                    <div className="bg-primary rounded-2xl  h-full w-full flex relative">
-                        <div className="absolute top-5 right-5 bg-white rounded-full p-2">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-2">
+                    <div className="bg-primary rounded-2xl h-[400px] md:h-full w-full flex relative">
+                        <div className="absolute top-5 right-5 bg-white rounded-full p-2 z-10">
                             <HeartIcon className="cursor-pointer" />
                         </div>
 
                         <div className="absolute bottom-5 w-full rounded-full p-2">
-                            <div className="w-full bg-white/60 px-10 py-6 rounded-2xl">
+                            <div className="w-full bg-white/60 px-4 md:px-10 py-4 md:py-6 rounded-2xl">
                                 <div className="flex justify-between items-center w-full">
                                     <div className="flex items-center justify-between w-full gap-2">
-                                        <p className="font-bold text-4xl text-secondary">AOA 500.000,00</p>
+                                        <p className="font-bold text-2xl md:text-4xl text-secondary">AOA 500.000,00</p>
                                         <div className="bg-primary hover:bg-primary-100 transition-all duration-300 ease-in-out rounded-full p-2">
                                             <ArrowUpRight className="text-white cursor-pointer hover:scale-105" />
                                         </div>
                                     </div>
                                 </div>
-                                <div className="mt-4 text-secondary text-md">
+                                <div className="mt-2 md:mt-4 text-secondary text-sm md:text-md">
                                     <p className="">
                                         Este imóvel fica no Talatona,
                                         condomineo Palmeiras. Possuí 4 quartos,
@@ -232,7 +232,6 @@ export default function HomePage() {
                                     </p>
                                 </div>
                             </div>
-
                         </div>
                         <Image
                             src={backgroundImage}
@@ -241,57 +240,56 @@ export default function HomePage() {
                             loading="eager" />
                     </div>
                     <div className="grid grid-cols-2 gap-2">
-                        <div className="bg-primary h-[300px] rounded-2xl flex relative">
-                            <div className="absolute top-5 right-5 bg-white rounded-full p-2">
-                                <HeartIcon className="cursor-pointer" />
+                        <div className="bg-primary aspect-square rounded-2xl flex relative">
+                            <div className="absolute top-2 right-2 md:top-5 md:right-5 bg-white rounded-full p-1 md:p-2 z-10">
+                                <HeartIcon className="cursor-pointer w-4 h-4 md:w-5 md:h-5" />
                             </div>
                             <Image
                                 src={InHouseKitchen}
                                 alt="Background"
-                                className="w-full h-[300px] bg-top object-cover rounded-2xl"
-                                height={300}
+                                className="w-full h-full bg-top object-cover rounded-2xl"
                                 loading="eager" />
                         </div>
 
-                        <div className="bg-primary h-[300px] rounded-2xl flex relative">
-                            <div className="absolute top-5 right-5 bg-white rounded-full p-2">
-                                <HeartIcon className="cursor-pointer" />
+                        <div className="bg-primary aspect-square rounded-2xl flex relative">
+                            <div className="absolute top-2 right-2 md:top-5 md:right-5 bg-white rounded-full p-1 md:p-2 z-10">
+                                <HeartIcon className="cursor-pointer w-4 h-4 md:w-5 md:h-5" />
                             </div>
 
                             <Image
                                 src={InHouseRoom}
                                 alt="Background"
-                                className="w-full h-[300px] bg-top object-cover rounded-2xl"
+                                className="w-full h-full bg-top object-cover rounded-2xl"
                                 loading="eager" />
                         </div>
-                        <div className="bg-primary h-[300px] rounded-2xl flex relative">
-                            <div className="absolute top-5 right-5 bg-white rounded-full p-2">
-                                <HeartIcon className="cursor-pointer" />
+                        <div className="bg-primary aspect-square rounded-2xl flex relative">
+                            <div className="absolute top-2 right-2 md:top-5 md:right-5 bg-white rounded-full p-1 md:p-2 z-10">
+                                <HeartIcon className="cursor-pointer w-4 h-4 md:w-5 md:h-5" />
                             </div>
 
                             <Image
                                 src={InHouseLivingRoom}
                                 alt="Background"
-                                className="w-full h-[300px] bg-top object-cover rounded-2xl"
+                                className="w-full h-full bg-top object-cover rounded-2xl"
                                 loading="eager" />
                         </div>
-                        <div className="bg-primary h-[300px] rounded-2xl flex relative">
-                            <div className="absolute top-5 right-5 bg-white rounded-full p-2">
-                                <HeartIcon className="cursor-pointer" />
+                        <div className="bg-primary aspect-square rounded-2xl flex relative">
+                            <div className="absolute top-2 right-2 md:top-5 md:right-5 bg-white rounded-full p-1 md:p-2 z-10">
+                                <HeartIcon className="cursor-pointer w-4 h-4 md:w-5 md:h-5" />
                             </div>
 
                             <Image
                                 src={InHouseBathroom}
                                 alt="Background"
-                                className="w-full h-[300px] bg-top object-cover rounded-2xl"
+                                className="w-full h-full bg-top object-cover rounded-2xl"
                                 loading="eager" />
                         </div>
                     </div>
                 </div>
             </section>
 
-            <section className="mb-10 relative flex h-130 w-full">
-                <div className="absolute -left-70">
+            <section className="my-10 md:my-20 relative flex flex-col md:flex-row items-center justify-center w-full overflow-hidden py-10 md:py-20">
+                <div className="hidden md:block absolute -left-70">
                     <Image
                         src={InsideLeft}
                         alt="Background"
@@ -301,9 +299,9 @@ export default function HomePage() {
                     />
                 </div>
 
-                <div className="absolute left-30 right-0 transform translate-x-1/2  h-[328px] w-[828px] rounded-2xl">
-                    <div className="flex flex-col gap-2 justify-center py-15 text-center items-center">
-                        <div className="text-4xl italic text-center font-bold text-foreground">
+                <div className="relative z-10 w-full md:max-w-xl px-6 md:px-0">
+                    <div className="flex flex-col gap-4 md:gap-2 justify-center py-8 md:py-15 text-center items-center">
+                        <div className="text-3xl md:text-4xl italic text-center font-bold text-foreground">
                             <p>
                                 Se você pode sonhar,
                             </p>
@@ -311,7 +309,7 @@ export default function HomePage() {
                                 você pode realizar
                             </p>
                         </div>
-                        <div className="w-2/3">
+                        <div className="w-full md:w-2/3 text-sm md:text-base">
                             Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate fugiat dignissimos exercitationem veritatis laborum perferendis esse ab et nam illo ipsa, maiores modi autem ullam minus? Error ducimus ipsa aliquam.
                         </div>
 
@@ -320,7 +318,7 @@ export default function HomePage() {
 
                 </div>
 
-                <div className="absolute -right-70 top-40">
+                <div className="hidden md:block absolute -right-70 top-40">
                     <Image
                         src={InsideRight}
                         alt="Background"
@@ -334,7 +332,7 @@ export default function HomePage() {
             <section className="mb-20">
                 <div className="flex justify-center items-center">
                     <div className="text-center flex flex-col items-center">
-                        <h1 className="text-4xl font-bold text-foreground italic">Vivendas disponíveis</h1>
+                        <h1 className="text-2xl md:text-4xl font-bold text-foreground italic">Vivendas disponíveis</h1>
                         <div className="rounded-full border w-fit mt-5 mb-10">
                             <p className="text-base font-semibold text-foreground p-2">Explorar mais imóveis</p>
                         </div>
@@ -377,17 +375,17 @@ export default function HomePage() {
 
                     <button
                         onClick={scrollPrev}
-                        className="absolute left-0 top-1/2 -translate-y-1/2 bg-white rounded-full p-2 shadow-md hover:bg-gray-100 transition-all z-10"
+                        className="absolute left-1 md:left-0 top-1/2 -translate-y-1/2 bg-white/80 md:bg-white rounded-full p-1 md:p-2 shadow-md hover:bg-gray-100 transition-all z-10"
                         aria-label="Anterior"
                     >
-                        <ChevronLeft className="w-6 h-6" />
+                        <ChevronLeft className="w-4 h-4 md:w-6 md:h-6" />
                     </button>
                     <button
                         onClick={scrollNext}
-                        className="absolute right-0 top-1/2 -translate-y-1/2 bg-white rounded-full p-2 shadow-md hover:bg-gray-100 transition-all z-10"
+                        className="absolute right-1 md:right-0 top-1/2 -translate-y-1/2 bg-white/80 md:bg-white rounded-full p-1 md:p-2 shadow-md hover:bg-gray-100 transition-all z-10"
                         aria-label="Próximo"
                     >
-                        <ChevronRight className="w-6 h-6" />
+                        <ChevronRight className="w-4 h-4 md:w-6 md:h-6" />
                     </button>
                 </div>
 
