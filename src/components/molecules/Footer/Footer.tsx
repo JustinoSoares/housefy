@@ -4,8 +4,8 @@ import Link from "next/link"
 export default function Footer() {
     return (
         <footer>
-            <div className="mx-6 mb-6">
-                <div className="bg-secondary overflow-hidden rounded-2xl relative">
+            <div className=" ">
+                <div className="bg-secondary overflow-hidden relative">
                     <div className="absolute top-0 right-0 w-96 h-96 bg-primary/10 rounded-full -translate-y-1/2 translate-x-1/2" />
                     <div className="absolute bottom-0 left-0 w-72 h-72 bg-primary/5 rounded-full translate-y-1/2 -translate-x-1/2" />
 
@@ -93,7 +93,7 @@ export default function Footer() {
                         </div>
                     </div>
 
-                    <div className="w-full text-white text-center text-[15rem] font-semibold pb-6">
+                    <div className="w-full text-white text-center text-[4rem] md:text-[10rem] lg:text-[15rem] font-semibold pb-6">
                         <p className="tracking-widest">Housefy</p>
                     </div>
 
